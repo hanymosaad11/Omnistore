@@ -1,0 +1,160 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+/* start header  */
+.header {
+  width: 95%;
+  margin: auto;
+  padding: 10px;
+  padding-bottom: 20px;
+}
+.header div {
+  width: calc(95% / 3);
+  float: left;
+}
+.header h1 {
+  font-size: 20px;
+  padding-top: 13px;
+}
+.header .nav ul li {
+  float: left;
+  list-style: none;
+  padding: 10px;
+  font-size: 20px;
+  font-weight: bold;
+}
+.header .img {
+  margin-left: 100px;
+}
+
+.header img {
+  margin-right: 10px;
+  width: 22px;
+  height: 22px;
+  margin-top: 13px;
+}
+.header input {
+  margin-left: 50px;
+  margin-top: 10px;
+  padding: 5px 10px;
+  border: none;
+  background-color: #eee;
+  border-radius: 5px;
+}
+/* end header  */
+
+hr {
+  width: 100%;
+  margin-top: 30px;
+}
+
+/* start page  */
+.page {
+  width: 70%;
+}
+.page div {
+  float: left;
+  width: 50%;
+}
+.page .image img {
+  width: 100%;
+}
+.page .form {
+  padding-left: 100px;
+  padding-top: 30px;
+  margin-top: 70px;
+}
+.page .form h2 {
+  padding-bottom: 5px;
+  font-size: 30px;
+}
+.page .form .par1 {
+  padding-bottom: 20px;
+}
+.page .form input {
+  display: block;
+  padding: 5px 15px;
+}
+.page .form .email,
+.page .form .password {
+  width: 90%;
+  border: none;
+  border-bottom: 2px solid #ccc;
+}
+.page .form .password {
+  margin-top: 25px;
+  margin-bottom: 20px;
+}
+.page .form .info {
+  width: 100%;
+}
+.page .form .info .log,
+.page .form .info .par2 {
+  float: left;
+}
+.page .form .info .log {
+  background-color: rgb(136, 52, 4);
+  color: white;
+  border-radius: 5px;
+}
+.page .form .info .par2 {
+  margin-left: 100px;
+  padding-top: 5px;
+  padding-left: 30px;
+  font-size: 15px;
+  color: #888;
+}
+/* end page  */
+
+/* start footer  */
+.footer {
+  width: 100%;
+  padding: 10px;
+  background-color: black;
+}
+.main{
+  background-color: black;
+}
+.footer .foot {
+  float: left;
+  width: calc(100% / 5);
+}
+.footer span {
+  display: block;
+  padding-top: 10px;
+}
+.footer h3 {
+  padding-top: 30px;
+}
+.footer h3,
+.footer span {
+  color: rgba(255, 255, 255, 0.93);
+}
+.footer h3 {
+  color: white;
+}
+.footer .over {
+  padding-bottom: 5px;
+  color: #888;
+  font-size: 14px;
+}
+.footer .foot input {
+  padding: 5px 10px;
+  border: 2px solid #777;
+  margin-top: 10px;
+  border-radius: 5px;
+}
+.footer .foot .qr .img1 {
+  float: left;
+}
+.footer .foot .qr span img {
+  margin-top: -9px;
+  padding-left: 10px;
+}
+/* end footer  */
+
+.clr {
+  clear: both;
+}
